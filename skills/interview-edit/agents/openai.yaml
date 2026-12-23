@@ -1,0 +1,4 @@
+interface:
+  display_name: "訪談工具 · 正片剪輯"
+  short_description: "剪輯粵語財經雙人對談，校準口型、排繁中字幕、製作有來源的圖卡並驗收成片"
+  default_prompt: "用 $interview-edit 檢查本期素材，按《Tipsy 講美市》的流程剪輯並驗收我指定的範圍。"

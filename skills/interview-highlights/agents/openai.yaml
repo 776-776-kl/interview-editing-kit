@@ -1,0 +1,4 @@
+interface:
+  display_name: "訪談工具 · 精華短片"
+  short_description: "從已確認的對談或原片選取獨立故事，保留原聲和口型校正，製作橫向或直向精華"
+  default_prompt: "用 $interview-highlights 從本期對談中剪一條約兩分鐘的橫向精華，保留粵語原聲和繁中大字字幕。"
